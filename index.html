@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Ankahi gift boxes</title>
+<meta name="claude:search" content="The website of Ankahi, a maker of customised gift boxes with a letter, jewellery, dried flowers and keepsakes. Visitors watch a film of a box being packed, build their own box with a live preview, write the letter, see the price range, and send the order on WhatsApp. Maroon and beige with vintage stickers and a full-screen video opening. Also: memory box, hamper, gift shop, custom gift builder.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=La+Belle+Aurore&family=Playfair+Display:ital@0;1&display=swap">
+<style>
+:root{color-scheme:light;--beige:#ecd9c0;--paper:#f7ebdb;--maroon:#5a0f22;--deep:#26090e;--ink:#3a0a16;--line:#c4a383;--soft:#6d3a3c}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--beige);color:var(--ink);font:18px/1.5 "EB Garamond",Georgia,serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance}h2{font-size:clamp(34px,4.6vw,52px)}p{max-width:58ch}img,video,svg{display:block;max-width:100%}a{color:inherit;text-underline-offset:4px}
+.band{padding:clamp(56px,8vw,104px) max(5vw,16px)}.in{max-width:1240px;margin:auto}.row{display:flex;flex-wrap:wrap;gap:12px}[hidden]{display:none!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border:0;border-radius:4px;background:var(--maroon);color:#fdf0df;font:500 18px "EB Garamond",Georgia,serif;text-decoration:none;cursor:pointer}.btn:hover{background:#7a1b34}.btn.lt{background:var(--beige);color:var(--ink)}.btn.lt:hover{background:#fff4e4}.btn.ol{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+:focus-visible{outline:3px solid #b8863b;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+.hero{position:relative;background:var(--deep);color:#fbeedd;min-height:min(100vh,920px);display:flex;flex-direction:column;overflow:hidden}
+.hero>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center}
+header{position:relative;background:linear-gradient(#26090ef0,#26090eb0 55%,#26090e00);padding-bottom:44px!important;display:flex;align-items:center;gap:8px 28px;padding:18px max(5vw,16px)}.logo{font:italic 32px/1 "Playfair Display",Georgia,serif;text-decoration:none;margin-right:auto}header a:not(.logo){text-decoration:none;padding:10px 0;text-shadow:0 1px 8px #26090e}header a:hover{text-decoration:underline}
+.ht{position:relative;margin:auto 0;padding:24px max(5vw,16px) 64px;display:grid;gap:22px;max-width:calc(5vw + 540px);justify-items:start}.ht h1{font-style:italic;font-size:clamp(44px,5.4vw,72px)}.ht p{font-size:21px;max-width:31ch}
+#top .pr{font:400 30px/1.2 "Playfair Display",Georgia,serif;color:#e8c39c}
+#pause{position:absolute;z-index:1;right:16px;bottom:16px;min-height:44px;padding:6px 16px;font-size:16px;background:#26090ecc;color:#fbeedd}
+@media(max-width:820px){.hero{min-height:0}.hero>video{position:relative;height:auto;aspect-ratio:1/1.02;order:2}.ht{order:3;margin:0;padding-top:8px;padding-bottom:48px;max-width:none}header{background:none;padding-bottom:18px!important}#pause{bottom:auto;top:84px}header a:not(.logo){display:none}header a.keep{display:block!important}}
+</style>
+<section class="hero" id="top"><video id="hv" src="hero.mp4" poster="img/hero.jpg" muted loop autoplay playsinline aria-label="An Ankahi box with a sealed letter, lit candle, dried flowers and a butterfly charm, petals falling"></video>
+<header><a class="logo" href="#top">Ankahi</a><a href="#film">Film</a><a href="#inside">What goes inside</a><a class="keep" href="#build">Make your box</a></header>
+<div class="ht"><h1>Jo keh na sake, woh likh do.</h1><p>A gift box made for one person: your letter, jewellery, and whatever else you want to put in it.</p><p class="pr">Rs 1,000 to Rs 1,500</p><div class="row"><a class="btn lt" href="#build">Make your box</a><a class="btn ol" href="#film">Watch the film</a></div></div>
+<button class="btn" id="pause" type="button">Pause video</button></section>
+
+<style>
+#film{background:var(--maroon);color:#fbeedd}#film .in{display:grid;gap:28px}#film video{width:100%;aspect-ratio:16/9;background:var(--deep);border-radius:4px}
+.sp{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px}
+</style>
+<section class="band" id="film"><div class="in"><div class="sp"><h2>Watch a box come together</h2><button class="btn lt" id="snd" type="button">Turn sound on</button></div><video id="fv" src="ankahi-film.mp4" poster="img/film.jpg" controls muted loop playsinline preload="metadata" aria-label="Film of an Ankahi box being packed"></video></div></section>
+
+<style>
+#inside .in{display:grid;gap:44px}.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 28px}.gal div{display:grid;gap:8px;align-content:start}.gal img,.gal svg{height:clamp(150px,18vw,220px);width:100%;object-fit:contain;filter:drop-shadow(0 8px 10px #3a0a1640);margin-bottom:10px}.gal h3{font:400 25px/1.2 "Playfair Display",Georgia,serif}.gal p{color:var(--soft)}
+@media(max-width:820px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="inside"><div class="in"><h2>What goes inside</h2><div class="gal">
+<div><img src="img/envelope.webp" alt="Envelope with a maroon wax seal"><h3>One letter</h3><p>In every box. Write it yourself, or tell us what you feel and we'll help with the words.</p></div>
+<div id="gj"><h3>Jewellery</h3><p>For her: a necklace, bracelet, earrings or ring. For him: a chain, bracelet, ring or watch.</p></div>
+<div><img src="img/bouquet.webp" alt="Bouquet of maroon roses"><h3>Flowers and keepsakes</h3><p>Dried roses, a candle, petals in a bottle, printed photos, chocolates.</p></div>
+<div><img src="img/key.webp" alt="Old brass key"><h3>Anything you choose</h3><p>Something only the two of you understand. Tell us and we'll make room for it.</p></div></div></div></section>
+
+<style>
+#build{background:var(--paper)}.bd{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,60px);margin-top:36px;align-items:start}
+.pv{position:sticky;top:20px;display:grid;gap:14px}#box{position:relative;aspect-ratio:10/7;filter:drop-shadow(0 18px 20px #3a0a1655)}#box>svg{width:100%;height:100%}#box .i{position:absolute;transform:translate(-50%,-50%) rotate(var(--r));filter:drop-shadow(0 5px 5px #1c050988);animation:drop .5s cubic-bezier(.2,.9,.3,1.1) backwards}#box .i>*{width:100%;height:auto}
+@keyframes drop{from{opacity:0;transform:translate(-50%,-130%) rotate(calc(var(--r) + 18deg)) scale(1.35)}}
+.note{background:var(--beige);padding:20px 24px;font:22px/1.5 "La Belle Aurore",cursive;overflow-wrap:anywhere;white-space:pre-wrap;max-height:240px;overflow:auto;max-width:none}
+#form{display:grid;gap:30px}fieldset{border:0;margin:0;padding:0;display:grid;gap:12px}legend,.lg{font:400 25px/1.2 "Playfair Display",Georgia,serif;padding:0;margin-bottom:12px}.lg{margin:0}
+.op{display:flex;flex-wrap:wrap;gap:8px}.op label{position:relative;cursor:pointer}.op input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.op span{display:flex;align-items:center;gap:8px;min-height:46px;padding:7px 16px;border:1.5px solid var(--line);border-radius:4px}.op svg,.op img{width:30px;height:30px;object-fit:contain}.op :checked+span{background:var(--maroon);border-color:var(--maroon);color:#fdf0df}.op :focus-visible+span{outline:3px solid #b8863b;outline-offset:2px}.op :disabled+span{opacity:.45}
+input[type=text],input[type=date],textarea{width:100%;min-height:50px;padding:11px 14px;border:1.5px solid var(--line);border-radius:4px;background:#fffaf2;color:var(--ink);font:18px/1.45 "EB Garamond",Georgia,serif}.fl{display:grid;gap:5px;font-weight:500}.hint{color:var(--soft);font-size:16px}#err{color:#a3162f;font-weight:600}
+#sent{background:var(--beige);padding:24px;display:grid;gap:14px}#msg{min-height:260px}
+@media(max-width:900px){.bd{grid-template-columns:minmax(0,1fr)}.pv{top:0;z-index:2;background:var(--paper);padding:8px 0;margin:0}.pv .note{display:none}#box{width:min(100%,430px);margin:auto}}
+@media(max-height:620px){.pv{position:static}}
+</style>
+<section class="band" id="build"><div class="in"><div class="sp"><h2>Make your box</h2><p>Customise it any way you like. Boxes cost Rs 1,000 to Rs 1,500, depending on what goes inside.</p></div><div class="bd"><div class="pv"><div id="box" role="img" aria-label="Preview of your box"></div><p class="note" id="note"></p></div>
+<form id="form" novalidate>
+<fieldset><legend>Who is it for?</legend><div class="op" id="who"></div></fieldset>
+<fieldset><legend>Box colour</legend><div class="op" id="tone"></div></fieldset>
+<fieldset><legend>Your letter</legend><div class="op" id="lt"></div><textarea id="letter" rows="5" maxlength="1500" aria-label="Your letter"></textarea><p class="hint" id="lh"></p></fieldset>
+<fieldset><legend>Jewellery</legend><div class="op" id="jew"></div></fieldset>
+<fieldset><legend>Add up to four</legend><div class="op" id="ext"></div></fieldset>
+<label class="fl"><span class="lg">Something else?</span><textarea id="other" rows="2" maxlength="400"></textarea><span class="hint">A perfume, a book, a scarf, a memory only they will know.</span></label>
+<label class="fl"><span class="lg">Name on the tag</span><input type="text" id="name" maxlength="40" autocomplete="off"></label>
+<label class="fl"><span class="lg">When do you need it?</span><input type="date" id="date"></label>
+<p id="err" role="alert"></p><button class="btn">Review my box</button>
+<div id="sent" hidden tabindex="-1"><h3 class="lg">Your box is ready to send</h3><p>Nothing has been ordered yet. Send this to Ankahi on WhatsApp and we'll reply with the exact price, between Rs 1,000 and Rs 1,500, and the delivery date before you pay.</p><textarea id="msg" readonly aria-label="Your order"></textarea><div class="row"><a class="btn" id="wa" target="_blank" rel="noopener">Send on WhatsApp</a><button class="btn ol" id="copy" type="button">Copy order</button></div></div>
+</form></div></div></section>
+
+<style>
+#how{background:var(--beige)}#how ol{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:36px}#how li{display:grid;gap:10px;justify-items:start;align-content:start}#how li img{height:130px}#how b{font:400 25px/1.2 "Playfair Display",Georgia,serif}
+.end{background:var(--maroon);color:#fbeedd;text-align:center}.end .in{display:grid;justify-items:center;gap:26px}.end .big{width:min(560px,100%)}
+.wall{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:20px 34px}.wall img{height:clamp(84px,11vw,140px)}
+footer{background:var(--deep);color:#ecd9c0;padding:28px max(5vw,16px)}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}footer a:not(.logo){padding:10px 0}
+</style>
+<section class="band" id="how"><div class="in"><h2>How it works</h2><ol><li><img src="img/torn.webp" alt=""><b>Choose and write</b><p>Pick what goes in the box and write the letter above.</p></li><li><img src="img/stamp.webp" alt=""><b>Send it on WhatsApp</b><p>We reply with photos of what's available, your exact price and a delivery date.</p></li><li><img src="img/seal.webp" alt=""><b>We pack and seal it</b><p>The letter is sealed with wax and the box is tied with a ribbon, ready to give.</p></li></ol></div></section>
+<section class="band end"><div class="in"><img class="big" src="img/plaque.webp" alt="Ankahi, preserve the moments you never said"><div class="wall"><img src="img/urdu.webp" alt="Ankahi written in Urdu"><img src="img/round.webp" alt=""><img src="img/butterfly.webp" alt=""><img src="img/arch.webp" alt=""><img src="img/rose.webp" alt=""><img src="img/sprigbow.webp" alt=""></div><a class="btn lt" href="#build">Make your box</a></div></section>
+<footer><div class="in"><a class="logo" href="#top">Ankahi</a><a href="#film">Film</a><a href="#inside">What goes inside</a><a href="#how">How it works</a><a href="#build">Make your box</a></div></footer>
+
+<script src="items.js"></script><script>{
+const $=i=>document.getElementById(i);
+/* Ankahi's WhatsApp number with country code and no +, e.g. 923001234567. Empty: the customer picks the chat. */
+const WHATSAPP='';
+const pic=k=>ART[k]?svg(k):`<img src="img/${k}.webp" alt="">`;
+const HER=[['necklace','Necklace'],['bracelet','Bracelet'],['earrings','Earrings'],['ring','Ring']],HIM=[['chain','Chain'],['bracelet','Bracelet'],['ring','Ring'],['watch','Watch']];
+const EX=[['bouquet','Dried roses'],['candle','Candle'],['petals','Petal bottle'],['photos','Printed photos'],['chocolates','Chocolates'],['key','Old key'],['books','Books'],['sprig','Dried sprig']];
+const S0={who:'Her',tone:'beige',lt:'own',jew:'necklace',ext:['bouquet','candle','photos'],letter:'',other:'',name:'',date:''};let S={...S0};
+const jl=()=>S.who=='Him'?HIM:S.who=='Her'?HER:[...HER,HIM[0],HIM[3]];
+const ops=(n,l,t='radio')=>$(n).innerHTML=l.map(([v,x,p])=>`<label><input type="${t}" name="${n}" id="${n}-${v}" value="${v}"${(t=='radio'?S[n]==v:S[n].includes(v))?' checked':''}><span>${p?pic(p):''}${x}</span></label>`).join('');
+const POS=[[86,30.7,21,6],[61.5,70,18.5,0],[86,70,18.5,6],[73.5,82,15,-14]];let last=[];
+function box(){const L=[['envelope',27.5,51,43,0],...(S.jew!='none'?[[S.jew,63.5,28.5,24,3]]:[]),...S.ext.map((k,i)=>[k,...POS[i]])];
+ $('box').innerHTML=boxSVG(S.tone)+L.map(([k,x,y,w,r])=>{const n=k+x,z={bouquet:.88,key:.62,sprig:.55}[k]||1;return`<div class="i" style="left:${x}%;top:${y}%;width:${w*z}%;--r:${r}deg;${last.includes(n)?'animation:none':''}">${pic(k)}</div>`}).join('');last=L.map(l=>l[0]+l[1]);
+ $('box').setAttribute('aria-label',`Preview: ${S.tone} box with a letter${L.slice(1).map(l=>', '+l[0]).join('')}`)}
+const note=()=>{$('note').textContent=S.letter.trim()&&S.lt=='own'?S.letter:'Not all feelings need to be said, some just need to be written.'};
+const lets=()=>{const o=S.lt=='own';$('letter').placeholder=o?'Dear…':'Who are they to you? What do you wish you had said?';$('lh').textContent=o?'English, Urdu or Roman Urdu. We copy it exactly as you write it.':"We'll write a draft and show it to you before it goes in the box."};
+function all(){ops('who',[['Her','For her'],['Him','For him'],['Anyone','Family or friend']]);ops('tone',[['beige','Beige'],['maroon','Maroon']]);ops('lt',[['own',"I'll write it"],['help','Help me write it']]);if(S.jew!='none'&&!jl().some(j=>j[0]==S.jew))S.jew=jl()[0][0];ops('jew',[...jl().map(([k,n])=>[k,n,k]),['none','No jewellery']]);ops('ext',EX.map(([k,n])=>[k,n,k]),'checkbox');cap();for(const i of['letter','other','name','date'])$(i).value=S[i];lets();note();box()}
+const cap=()=>document.querySelectorAll('#ext input').forEach(e=>e.disabled=!e.checked&&S.ext.length>3);
+const keep=()=>window.claude?.hot?.snapshot?.(()=>S);
+$('form').addEventListener('input',e=>{const t=e.target,n=t.name||t.id;if(t.id=='msg')return;$('sent').hidden=true;
+ if(n=='ext'){t.checked?S.ext.push(t.value):S.ext=S.ext.filter(x=>x!=t.value);cap();box()}
+ else{S[n]=t.value;if(n=='who'){all();$('who-'+S.who).focus()}if(n=='tone'||n=='jew')box();if(n=='lt'||n=='letter'){lets();note()}}keep()});
+const d=new Date(),iso=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;$('date').min=iso;
+const nm=(l,k)=>l.find(x=>x[0]==k)?.[1];
+$('form').onsubmit=e=>{e.preventDefault();const bad=(i,t)=>{$('err').textContent=t;$(i).focus()};
+ if(!S.letter.trim())return bad('letter',S.lt=='own'?'Write your letter, or choose "Help me write it".':'Tell us a little about them so we can help with the letter.');if(S.date&&S.date<iso)return bad('date','Choose today or a later date.');$('err').textContent='';
+ $('msg').value=['Assalam o alaikum! I would like an Ankahi box.','','For: '+({Her:'her',Him:'him',Anyone:'family or friend'})[S.who],'Box colour: '+S.tone,'Jewellery: '+(S.jew=='none'?'none':nm(jl(),S.jew)),'Also inside: '+(S.ext.map(k=>nm(EX,k)).join(', ')||'nothing extra'),...(S.other.trim()?['Something else: '+S.other.trim()]:[]),...(S.name.trim()?['Name on tag: '+S.name.trim()]:[]),...(S.date?['Needed by: '+new Date(S.date+'T12:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})]:[]),'Price range: Rs 1,000 to Rs 1,500','',S.lt=='own'?'My letter:':'Please help me write the letter:',S.letter.trim()].join('\n');
+ $('wa').href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent($('msg').value);$('sent').hidden=false;$('sent').focus();$('sent').scrollIntoView({block:'center'})};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').value);$('copy').textContent='Copied';setTimeout(()=>$('copy').textContent='Copy order',1800)}catch{$('msg').select()}};
+$('gj').insertAdjacentHTML('afterbegin',svg('necklace',220));
+const v=$('hv'),pb=()=>$('pause').textContent=v.paused?'Play video':'Pause video';v.onplay=v.onpause=pb;$('pause').onclick=()=>v.paused?v.play().catch(()=>{}):v.pause();if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.autoplay=false;v.pause()}pb();
+/* The film plays by itself while it is on screen. Browsers only allow that muted, so sound needs a tap. */
+const fv=$('fv');let seen=false,byUs=false,stopped=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const see=new IntersectionObserver(([e])=>{seen=e.isIntersecting;if(seen&&!stopped)fv.play().catch(()=>{});else if(!seen&&!fv.paused){byUs=true;fv.pause()}},{threshold:.35});see.observe(fv);
+fv.onpause=()=>{if(!byUs&&seen&&!fv.ended)stopped=true;byUs=false};fv.onplay=()=>{stopped=false};
+fv.onvolumechange=()=>$('snd').textContent=fv.muted?'Turn sound on':'Turn sound off';
+$('snd').onclick=()=>{fv.muted=!fv.muted;if(!fv.muted){fv.volume=1;fv.currentTime=0;fv.play().catch(()=>{})}};
+all();const start=x=>{if(x?.who){S={...S0,...x};all()}};window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}</script></body></html>
